@@ -1,0 +1,7 @@
+## Interface: 20504
+## Title: AH AutoBuyer
+## Notes: Scans AH for one item and shows a BUY button when found (TBC Anniversary)
+## Version: 2.0.0
+## SavedVariables: AHAutoBuyerDB
+
+AHAutoBuyer.lua
